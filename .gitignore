@@ -1,0 +1,24 @@
+# Python
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+*.env
+!*.env.example
+firmware/include/config.h
+
+# PlatformIO
+firmware/.pio/
+firmware/.vscode/
+.pio/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.save
